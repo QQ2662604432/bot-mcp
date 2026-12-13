@@ -1,0 +1,18 @@
+# 运行时
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+memory.json
+
+# 构建产物 / 编辑器
+build/
+.gradle/
+run/
+*.class
+.DS_Store
